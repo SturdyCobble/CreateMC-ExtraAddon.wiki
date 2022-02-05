@@ -128,7 +128,7 @@ Recipe using reinforced depot and beacon beam.
 ```
 {
  "type" : "HSB_RANGE",
- "ranges" : [<hue_start>, <hue_end>,<saturation_start>, <saturation_end>,<brightness_start>, <brightness_end>] 
+ "ranges" : [<hue_start>, <hue_end>, <saturation_start>, <saturation_end>, <brightness_start>, <brightness_end>] 
 }
 ```
  h) Random mode. Using the given seed and the world's seed, get random combination of two stained glasses.
