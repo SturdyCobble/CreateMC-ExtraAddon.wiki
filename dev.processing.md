@@ -1,3 +1,5 @@
+> **NOTICE: This is a temporary wiki page for dev/processing branch. The contents of this page can be updated or deleted without notice.**
+
 ## Custom Fan Recipe
 Following two tags specify the block and fluid used for the custom fan recipes.
 * blocks/fan_source
