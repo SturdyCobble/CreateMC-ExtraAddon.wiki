@@ -83,38 +83,38 @@ Recipe using reinforced depot and beacon beam.
 
 `"color filter": <one of the following json objects>`
 
- 1) High chroma mode. Color with chroma (saturation) value larger than or equal to 50% (Default. Can be altered from the config)
+ a) High chroma mode. Color with chroma (saturation) value larger than or equal to 50% (Default. Can be altered from the config)
 ```
 {
  "type" : "HIGH_CHROMA"
 }
 ```
- 2) Low chroma mode. Color with chroma (saturation) value less than or equal to 20% (Default. Can be altered from the config)
+ b) Low chroma mode. Color with chroma (saturation) value less than or equal to 20% (Default. Can be altered from the config)
 ```
 {
  "type" : "LOW_CHROMA"
 }
 ```
- 3) High brightness mode. Color with brightness value greater than or equal to 70% (Default. Can be altered from the config)
+ c) High brightness mode. Color with brightness value greater than or equal to 70% (Default. Can be altered from the config)
 ```
 {
  "type" : "HIGH_VALUE"
 }
 ```
- 4) Low brightness mode. Color with brightness value less than or equal to 30% (Default. Can be altered from the config)
+ d) Low brightness mode. Color with brightness value less than or equal to 30% (Default. Can be altered from the config)
 ```
 {
  "type" : "LOW_VALUE"
 }
 ```
- 5) "Around the color" mode. Specify the color (in hex or name) and the radius in RGB space. (Each component of a color is within the range of 0.0 to 1.0)
+ e) "Around the color" mode. Specify the color (in hex or name) and the radius in RGB space. (Each component of a color is within the range of 0.0 to 1.0)
 ```
 {
  "type" : "COLOR_RADIUS",
  "radius" : <float value>
 }
 ```
- 6) Range mode. Specify which component of HSB color space will be restricted and the range of the value. (Each component of HSB space is in the range of 0.0 to 1.0). If the range's start value is larger than its end value, it checks whether the value is smaller than the start or larger than the end. ("equal to" case also returns true.)
+ f) Range mode. Specify which component of HSB color space will be restricted and the range of the value. (Each component of HSB space is in the range of 0.0 to 1.0). If the range's start value is larger than its end value, it checks whether the value is smaller than the start or larger than the end. ("equal to" case also returns true.)
 ```
 {
  "type" : <"HUE_RANGE" or "SAT_RANGE" or "VAL_RANGE">,
@@ -122,14 +122,14 @@ Recipe using reinforced depot and beacon beam.
 }
 ```
 
- 7) HSB Range mode. Similar to the above but deal with the all of HSB components. Note that "ranges" used instead of "range".
+ g) HSB Range mode. Similar to the above but deal with the all of HSB components. Note that "ranges" used instead of "range".
 ```
 {
  "type" : "HSB_RANGE",
  "ranges" : [<hue_start>, <hue_end>,<saturation_start>, <saturation_end>,<brightness_start>, <brightness_end>] 
 }
 ```
- 8) Random mode. Using the given seed and the world's seed, get random combination of two stained glasses.
+ h) Random mode. Using the given seed and the world's seed, get random combination of two stained glasses.
 ```
 {
  "type" : "RANDOM",
