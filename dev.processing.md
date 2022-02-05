@@ -88,14 +88,12 @@ Recipe using reinforced depot and beacon beam.
 {
  "type" : "HIGH_CHROMA"
 }
-
 ```
  2) Low chroma mode. Color with chroma (saturation) value less than or equal to 20% (Default. Can be altered from the config)
 ```
 {
  "type" : "LOW_CHROMA"
 }
-
 ```
  3) High brightness mode. Color with brightness value greater than or equal to 70% (Default. Can be altered from the config)
 ```
