@@ -79,7 +79,7 @@ Recipe using reinforced depot and beacon beam.
 
 `"mixed color" : [List of dye color names.]`
 
-4. Color filter : For the complex recipe. Add one of prescribed color filters in json object.
+4. Color filter : For the complex recipe. Add one of prescribed color filters as json object.
 
 `"color filter": <one of the following json objects>`
 
